@@ -6,8 +6,8 @@
 | **Tags** | `Math`, `Dynamic Programming`, `Memoization` |
 | **Language** | python3 |
 | **Runtime** | 0 ms |
-| **Memory** | 19.3 MB |
-| **Synced** | 2026-12-24T06:17:27.622Z |
+| **Memory** | 7.9 MB |
+| **Synced** | 2026-12-24T06:27:28.249Z |
 
 ## Links
 
